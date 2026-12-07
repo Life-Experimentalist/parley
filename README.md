@@ -95,3 +95,7 @@ Ledger table by [AG Grid Community](https://www.ag-grid.com/). Fonts are Hind an
 ## License
 
 MIT. See `LICENSE`.
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me).
