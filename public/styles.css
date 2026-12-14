@@ -290,6 +290,7 @@ select#lang {
 .reminder .after { margin-top: 10px; }
 
 footer { margin-top: 64px; font-size: 14px; color: var(--ink-soft); }
+footer a { color: inherit; }
 
 .toast {
   position: fixed;
