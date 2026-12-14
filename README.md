@@ -99,3 +99,7 @@ MIT. See `LICENSE`.
 ---
 
 Built by [Krishna GSVV](https://vkrishna04.me).
+
+Live site: https://parley.vkrishna04.me/
+
+More projects: https://vkrishna04.me/projects
